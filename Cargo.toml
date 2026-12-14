@@ -1,0 +1,14 @@
+[package]
+name = "live2d-psd-lint"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency Live2D Cubism PSD layer manifest linter: canonical 7-part group checks, _L/_R symmetry pairing, essential rig coverage scoring, and layer hygiene diagnostics."
+license = "MIT"
+homepage = "https://makevtuber.com/live2d-layer-splitter"
+repository = "https://github.com/framekit-lab/live2d-psd-lint-rs"
+documentation = "https://docs.rs/live2d-psd-lint"
+readme = "README.md"
+keywords = ["live2d", "psd", "vtuber", "lint", "rigging"]
+categories = ["graphics", "development-tools", "multimedia::images"]
+
+[dependencies]
